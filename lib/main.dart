@@ -1,5 +1,6 @@
 import 'package:f_ui_design/continuing.dart';
 import 'package:f_ui_design/home.dart';
+import 'package:f_ui_design/question.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -17,7 +18,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: MyHomePage(),
+      home: Question(),
     );
   }
 }
