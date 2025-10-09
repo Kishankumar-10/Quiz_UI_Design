@@ -13,6 +13,7 @@ A beautiful and interactive travel quiz application built with Flutter, featurin
 ## 🎨 Screenshots
 
 The app features three main screens:
+
 - **Home Screen**: Level selection with gradient cards
 - **Quiz Screen**: Interactive question interface with multiple choice answers
 - **Level Details**: Challenge description and continuation prompts
@@ -20,6 +21,7 @@ The app features three main screens:
 ## 🚀 Getting Started
 
 ### Prerequisites
+
 - Flutter SDK (>=3.7.2)
 - Dart SDK
 - Android Studio / VS Code
@@ -28,17 +30,20 @@ The app features three main screens:
 ### Installation
 
 1. Clone the repository:
+
 ```bash
 git clone https://github.com/yourusername/Quiz_UI_Design.git
 cd Quiz_UI_Design
 ```
 
 2. Install dependencies:
+
 ```bash
 flutter pub get
 ```
 
 3. Run the app:
+
 ```bash
 flutter run
 ```
@@ -103,8 +108,6 @@ images/
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 📞 Contact
-
-Your Name - your.email@example.com
 
 Project Link: [https://github.com/yourusername/Quiz_UI_Design](https://github.com/yourusername/Quiz_UI_Design)
 
